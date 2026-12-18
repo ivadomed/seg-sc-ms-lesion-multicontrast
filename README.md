@@ -23,6 +23,7 @@ The repository contains all the code for the SC MS lesion segmentation project:
 - `dataset_analysis`: code used to analyze the data
 - `evaluation`: code used to evaluate the performance of the model
 - `nnunet`: code used for training with nnunet
+- `nndetection`: code used to train a lesion detection model with nnDetection and compare it with the segmentation model
 - `post-processing`: code used for post-processing
 </details>
 
